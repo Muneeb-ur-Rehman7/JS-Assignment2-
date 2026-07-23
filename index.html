@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Calculator</h2>
+  <p id="output"></p>
+
+  <table>
+    <tr>
+      <td onclick="press('1')">1</td>
+      <td onclick="press('2')">2</td>
+      <td onclick="press('3')">3</td>
+      <td class="operator" onclick="press('+')">+</td>
+      <td class="operator" onclick="press('-')">-</td>
+    </tr>
+    <tr>
+      <td onclick="press('4')">4</td>
+      <td onclick="press('5')">5</td>
+      <td onclick="press('6')">6</td>
+      <td class="operator" onclick="press('/')">/</td>
+      <td class="operator" onclick="press('*')">*</td>
+    </tr>
+    <tr>
+      <td onclick="press('7')">7</td>
+      <td onclick="press('8')">8</td>
+      <td onclick="press('9')">9</td>
+      <td colspan="2" class="equals" onclick="press('=')">=</td>
+    </tr>
+    <tr>
+      <td colspan="2" onclick="press('0')">0</td>
+      <td colspan="3" class="clear" onclick="press('C')">C</td>
+    </tr>
+  </table>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>
